@@ -111,3 +111,27 @@ h1,h2,h3{font-family:'Oswald',sans-serif;margin:0}
   .site-header{height:auto;padding:14px}
   .cat-meta{display:none}
 }
+
+/* Level badges (Débutant / Pro) */
+.level-badge{
+  display:inline-block;
+  font-size:11px;
+  font-weight:600;
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  padding:2px 8px;
+  border-radius:999px;
+  vertical-align:middle;
+  margin-left:6px;
+}
+.level-badge.level-débutant,
+.level-badge.level-debutant{
+  background:rgba(47,111,237,.14);
+  color:#6FA0FF;
+  border:1px solid rgba(111,160,255,.35);
+}
+.level-badge.level-pro{
+  background:rgba(242,163,61,.14);
+  color:var(--accent);
+  border:1px solid rgba(242,163,61,.4);
+}
