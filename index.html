@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoMécano — Forum communautaire de mécanique automobile</title>
+<meta name="description" content="AutoMécano, le forum des passionnés de mécanique auto : diagnostic, réparations, entretien, entraide entre mécaniciens et amateurs.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-icon">🔧</span>
+    <span class="brand-name">AUTOMÉCANO</span>
+  </div>
+  <nav class="main-nav">
+    <a href="#categories">Catégories</a>
+    <a href="#stats">Le forum</a>
+    <a href="#regles">Règles</a>
+  </nav>
+  <button class="btn-primary">Connexion</button>
+</header>
+
+<section class="hero">
+  <p class="eyebrow">Entraide & savoir-faire</p>
+  <h1>Le forum des passionnés<br>de mécanique auto</h1>
+  <p class="hero-sub">Posez vos questions, partagez vos réparations et trouvez des réponses de mécaniciens pros et d'amateurs expérimentés.</p>
+  <form class="search-bar" onsubmit="return false">
+    <input type="search" placeholder="Rechercher : code panne, symptôme, modèle…" aria-label="Rechercher sur le forum">
+    <button type="submit">Rechercher</button>
+  </form>
+</section>
+
+<div class="ad-slot" aria-label="Emplacement publicitaire">
+  <div class="ad-label">Publicité</div>
+  <div class="ad-box">Emplacement bannière 728×90</div>
+</div>
+
+<section class="stats" id="stats">
+  <div class="stat-tile"><div class="stat-num">1 240</div><div class="stat-label">Membres inscrits</div></div>
+  <div class="stat-tile"><div class="stat-num">3 560</div><div class="stat-label">Sujets ouverts</div></div>
+  <div class="stat-tile"><div class="stat-num">18 920</div><div class="stat-label">Messages postés</div></div>
+</section>
+
+<main class="layout">
+  <section class="categories" id="categories">
+    <h2>Catégories</h2>
+
+    <a class="cat-row" href="#">
+      <div class="cat-icon">⚙️</div>
+      <div class="cat-text">
+        <div class="cat-title">Moteur & Mécanique</div>
+        <div class="cat-desc">Pannes moteur, courroies, distribution, compression</div>
+      </div>
+      <div class="cat-meta">842 sujets<br><span>dernier message il y a 12 min</span></div>
+    </a>
+
+    <a class="cat-row" href="#">
+      <div class="cat-icon">🔋</div>
+      <div class="cat-text">
+        <div class="cat-title">Électricité auto</div>
+        <div class="cat-desc">Batterie, alternateur, câblage, électronique embarquée</div>
+      </div>
+      <div class="cat-meta">610 sujets<br><span>dernier message il y a 40 min</span></div>
+    </a>
+
+    <a class="cat-row" href="#">
+      <div class="cat-icon">🖥️</div>
+      <div class="cat-text">
+        <div class="cat-title">Diagnostic & codes OBD</div>
+        <div class="cat-desc">Lecture valises, codes défauts, capteurs</div>
+      </div>
+      <div class="cat-meta">455 sujets<br><span>dernier message il y a 1 h</span></div>
+    </a>
+
+    <a class="cat-row" href="#">
+      <div class="cat-icon">🎨</div>
+      <div class="cat-text">
+        <div class="cat-title">Carrosserie & peinture</div>
+        <div class="cat-desc">Débosselage, retouches, rouille, peinture</div>
+      </div>
+      <div class="cat-meta">298 sujets<br><span>dernier message il y a 3 h</span></div>
+    </a>
+
+    <a class="cat-row" href="#">
+      <div class="cat-icon">🛞</div>
+      <div class="cat-text">
+        <div class="cat-title">Pneus & suspension</div>
+        <div class="cat-desc">Usure, géométrie, amortisseurs, bruits de suspension</div>
+      </div>
+      <div class="cat-meta">371 sujets<br><span>dernier message il y a 5 h</span></div>
+    </a>
+
+    <a class="cat-row" href="#">
+      <div class="cat-icon">🧴</div>
+      <div class="cat-text">
+        <div class="cat-title">Entretien & vidange</div>
+        <div class="cat-desc">Vidanges, filtres, courroies d'accessoires, révisions</div>
+      </div>
+      <div class="cat-meta">204 sujets<br><span>dernier message il y a 8 h</span></div>
+    </a>
+  </section>
+
+  <aside class="sidebar">
+    <div class="panel">
+      <h3>Top contributeurs</h3>
+      <ul class="rank-list">
+        <li><span>Yassine_Mecano</span><span>2 340 pts</span></li>
+        <li><span>GarageKhenifra</span><span>1 980 pts</span></li>
+        <li><span>DieselDoctor</span><span>1 710 pts</span></li>
+      </ul>
+    </div>
+    <div class="panel" id="regles">
+      <h3>Règles du forum</h3>
+      <p>Respect entre membres, pas de publicité, précisez toujours le modèle et l'année du véhicule.</p>
+      <button class="btn-secondary">Lire les règles</button>
+    </div>
+    <div class="ad-slot ad-slot--sidebar" aria-label="Emplacement publicitaire">
+      <div class="ad-label">Publicité</div>
+      <div class="ad-box ad-box--square">Emplacement pavé 300×250</div>
+    </div>
+  </aside>
+</main>
+
+<footer class="site-footer">
+  <p>© 2026 AutoMécano — forum communautaire de mécanique</p>
+</footer>
+
+</body>
+</html>
