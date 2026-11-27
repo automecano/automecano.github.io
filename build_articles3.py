@@ -10,7 +10,8 @@ esc, slugify, PAGE_HEAD, PAGE_FOOT, CATS = ba2.esc, ba2.slugify, ba2.PAGE_HEAD, 
 ARTICLES3 = {}
 for slug, _, _ in CATS:
     mod = importlib.import_module(f"art3_{slug}")
-    ARTICLES3[slug] = mod.ARTICLES3
+    mod4 = importlib.import_module(f"art4_{slug}")   # vague 4 : 20 articles de plus par catégorie
+    ARTICLES3[slug] = mod.ARTICLES3 + mod4.ARTICLES4
 
 def build():
     # garde-fou : pas de titre ou de slug en double
@@ -28,7 +29,7 @@ def build():
         new_arts = ARTICLES3[slug]
         for (t, lvl, teaser, body) in new_arts:
             assert len(body) >= 2, t
-        assert len(new_arts) == 20, (slug, len(new_arts))
+        assert len(new_arts) == 40, (slug, len(new_arts))
 
         rows = []
         n = 1
