@@ -474,6 +474,7 @@ PAGE_HEAD = """<!doctype html>
 .article-link-row p{{margin:4px 0 0;font-size:13px;color:#9B9B9E;max-width:600px}}
 .article-num{{color:#4A4A4D;font-size:13px;flex:none;width:28px}}
 </style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8288674225191943" crossorigin="anonymous"></script>
 </head>
 <body>
 <header class="site-header">
